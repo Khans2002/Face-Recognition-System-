@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Mac
+.DS_Store
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Project Data (SENSITIVE)
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and Recordings
+*.log
+*.mov
+*.mp4
